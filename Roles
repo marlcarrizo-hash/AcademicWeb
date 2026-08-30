@@ -1,0 +1,26 @@
+Los Roles y sus Permisos (Lo que hace cada uno)
+En nuestro sistema, la seguridad y las funciones se dividen en estos tres perfiles:
+
+ADMINISTRADOR (Bedelía / Superusuario(:
+
+Qué hace: Tiene control total del sistema.
+
+Permisos en BD: Puede insertar (INSERT), modificar (UPDATE) y eliminar (DELETE) datos en todas las tablas.
+
+Funciones: Da de alta a profesores y alumnos, crea las materias, abre las comisiones, asigna los horarios y emite los certificados analíticos oficiales.
+
+PROFESOR (Docente):
+
+Qué hace: Gestiona únicamente las clases que tiene asignadas.
+
+Permisos en BD: Solo puede leer (SELECT) sus comisiones y a sus alumnos inscriptos. Solo puede insertar o modificar (INSERT/UPDATE) en las tablas de Asistencia e Inscripcion (para cargar notas).
+
+Funciones: Toma asistencia en el aula, justifica faltas, carga notas parciales y cierra las actas definitivas.
+
+ESTUDIANTE (Alumno):
+
+Qué hace: Consume el servicio para su autogestión.
+
+Permisos en BD: Solo puede leer (SELECT) las materias disponibles, su historial y sus asistencias. Solo puede insertar (INSERT) en la tabla Inscripcion para anotarse a una cursada.
+
+Funciones: Se inscribe a materias, se da de baja, consulta su presentismo y descarga su constancia de alumno regular.
